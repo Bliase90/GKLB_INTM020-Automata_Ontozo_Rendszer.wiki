@@ -1,6 +1,6 @@
 # **Prototípus Dokumentáció**
 
-## # **Bevezetés**
+## **Bevezetés**
 A projekt témája egy automata öntöző rendszer létrehozása Raspberry Pi segítségével.
 A rövid elképzelés, hogy talaj nedvesség mérő szenzorral figyeljük a virágföldet.
 Amikor az érték kirtikus, vagyis "száraz" értéket vesz fel, akkor a rendszer bekapcsol és meglocsolja a növényt.
@@ -9,5 +9,5 @@ Illetve, ha valaki feldékeny, akkor ez megoldja a problémát.
 
 Vágjunk is bele a tervezésbe és megvalósításba...
 
-**# Szükséges Eszközök**
+** Szükséges Eszközök**
 
