@@ -1,4 +1,4 @@
-# **Prototípus Dokumentáció**
+# **Fejlesztési Dokumentáció**
 
 ## **Bevezetés**
 A projekt témája egy automata öntöző rendszer létrehozása Raspberry Pi segítségével.
@@ -10,4 +10,12 @@ Illetve, ha valaki feldékeny, akkor ez megoldja a problémát.
 Vágjunk is bele a tervezésbe és megvalósításba...
 
 ## **Szükséges Eszközök**
-
+> 1db próba panel
+>
+> 1db forrasztó páka
+>
+> 1 tekercs forrasztó ón
+>
+> 1db kisméretű csillag csavarhózú
+>
+> 1db  
