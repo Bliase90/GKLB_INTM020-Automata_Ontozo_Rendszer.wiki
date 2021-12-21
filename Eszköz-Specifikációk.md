@@ -2,6 +2,8 @@
 
 ## Raspberry Pi 3 B+
 
+### GPIO PIN KIOSZTÁS
+
 ![GPIO PIN Kiosztás](https://i.imgur.com/1ePQFSW.png)
 
 ## 4 vonallal rendelkező Relés Panel
