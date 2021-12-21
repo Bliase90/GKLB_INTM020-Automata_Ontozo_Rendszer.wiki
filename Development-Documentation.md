@@ -77,78 +77,78 @@ Tömören a Szekció Tartalma:
 - Az első verzió software-es megtervezése.
 - Esetleges fejlesztési lehetőségek felmérése.
 
-### Software Megvalósítása I.
+### [Software Megvalósítása I.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Software-Megval%C3%B3s%C3%ADt%C3%A1sa-I.)
 
 Tömören a Szekció Tartalma:
 - Az első verzióhoz szükséges szoftverek telepítése.
 - A tervezett kódok megírása.
 - A Tervezett kódok kipróbálása.
 
-### Felmerülő Problémák I.
+### [Felmerülő Problémák I.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Felmer%C3%BCl%C5%91-Probl%C3%A9m%C3%A1k-I.)
 
 Tömören a Szekció Tartalma:
 - Felmerült problémák leírása.
 - Felmerült problémák megoldásának módja. 
 
-### Hardware Tervezése II.
+### [Hardware Tervezése II.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Tervez%C3%A9se-II.)
 
 Tömören a Szekció Tartalma:
 - A második verzió hardware-es megtervezése.
 - Szükséges Eszközök Beszerzése
 
-### Hardware Megvalósítása II.
+### [Hardware Megvalósítása II.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Megval%C3%B3s%C3%ADt%C3%A1sa-II.)
 
 Tömören a Szekció Tartalma:
 - A második verzió hardware-es megvalósítása.
 - Esetleges további lehetőségek elemzése.
 
-### Software Tervezése II.
+### [Software Tervezése II.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Software-Tervez%C3%A9se-II.)
 
 Tömören a Szekció Tartalma:
 
 - A második verzió software-es megtervezése.
 - Esetleges fejlesztési lehetőségek felmérése.
 
-### Software Megvalósítása II.
+### [Software Megvalósítása II.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Software-Megval%C3%B3s%C3%ADt%C3%A1sa-II.)
 
 Tömören a Szekció Tartalma:
 - A második verzióhoz szükséges szoftverek telepítése.
 - A tervezett kódok megírása.
 - A Tervezett kódok kipróbálása.
 
-### Felmerülő Problémák II.
+### [Felmerülő Problémák II.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Felmer%C3%BCl%C5%91-Probl%C3%A9m%C3%A1k-II.)
 
 Tömören a Szekció Tartalma:
 - Felmerült problémák leírása.
 - Felmerült problémák megoldásának módja. 
 
-### Hardware Tervezése III.
+### [Hardware Tervezése III.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Tervez%C3%A9se-III.)
 
 Tömören a Szekció Tartalma:
 - A harmadik verzió hardware-es megtervezése.
 - Szükséges Eszközök Beszerzése
 
-### Hardware Megvalósítása III.
+### [Hardware Megvalósítása III.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Megval%C3%B3s%C3%ADt%C3%A1sa-III.)
 
 Tömören a Szekció Tartalma:
 - A harmadik verzió hardware-es megvalósítása.
 - Esetleges további lehetőségek elemzése.
 
-### Software Tervezése III.
+### [Software Tervezése III.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Software-Tervez%C3%A9se-III.)
 
 Tömören a Szekció Tartalma:
 
 - A harmadik verzió software-es megtervezése.
 - Esetleges fejlesztési lehetőségek felmérése.
 
-### Software Megvalósítása III.
+### [Software Megvalósítása III.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Software-Megval%C3%B3s%C3%ADt%C3%A1sa-III.)
 
 Tömören a Szekció Tartalma:
 - A harmadik verzióhoz szükséges szoftverek telepítése.
 - A tervezett kódok megírása.
 - A Tervezett kódok kipróbálása.
 
-### Felmerülő Problémák III.
+### [Felmerülő Problémák III.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Felmer%C3%BCl%C5%91-Probl%C3%A9m%C3%A1k-III.)
 
 Tömören a Szekció Tartalma:
 - Felmerült problémák leírása.
