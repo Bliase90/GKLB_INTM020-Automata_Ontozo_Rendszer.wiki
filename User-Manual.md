@@ -163,4 +163,12 @@ Ezzel a parancssal letöltjük a PHP környezetet Pi-re.
 2. Másold be a `/var/www/html` mappába.
 3. Töröld a `/var/www/html` mappából az "index.html" file-t.
 
+## Öntöző Rendszer Használata
 
+1. Csatlakoztasd a szenzort a kívánt virágföldbe.
+2. Ha nem aktiváltad az "index.php"-t, akkor automatikusan futnia kell a Flask servernek.
+3. Nyiss böngészőt.
+4. Add meg a 0.0.0.0 ip címet.
+5. Kapcsold be az "auto_water" funkciót a gombbal.
+
+Figyelem! - A rezisztív szenzor állandó használat alatt könnyen korrodálódik, így 3-4 hét alatt korrózió hatására veszthet a pontosságából.
