@@ -75,3 +75,35 @@ SQL adatok lekérése és tárolása
 `mysqli_close();`
 
 `?>`
+
+**High Charts kód:**
+
+`$(function () {`
+
+`$('#container').highcharts({`
+`chart: {`
+`type: 'line'`
+`},`
+`time: {`
+`timezone: 'America/New_York'`
+`},`
+`title: {`
+`text: 'Temperature vs Time'`
+`},`
+`xAxis: {`
+`title: {`
+`text: 'Time'`
+`},`
+`type: 'datetime',`
+`},`
+`yAxis: {`
+`title: {`
+`text: 'Temperature'`
+`}`
+`},`
+`series: [{`
+`name: 'Celcius',`
+`data: <?php echo json_encode($dateTemp, JSON_NUMERIC_CHECK);?>`
+`}]`
+`});`
+`});`
