@@ -1,5 +1,3 @@
-# Hardware Tervezése I.
-
 ## **Szükséges Eszközök**
 
 > 1db [Raspberry Pi 3 B+](https://www.amazon.de/-/en/Raspberry-1373331-Model-Motherboard-1GB/dp/B07BFH96M3/ref=sr_1_2?crid=MX10MM81RM3H&keywords=raspberry+pi+3b%2B&qid=1639915724&sprefix=raspberry+pi+3b%2B%2Caps%2C154&sr=8-2)
