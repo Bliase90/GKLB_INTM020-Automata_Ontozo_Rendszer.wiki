@@ -69,8 +69,7 @@ Ez telepíteni fogja a PSUTIL modult.
 
 A "water.py" egy Python script, ami a főbb funkciókat fogja ellátni a GPIO vezérlésben beleértve a szenzort, szivattyút.
 
-A python kód:
------------------------------
+**A python kód:**
 
 Modulok Importálása:
 
@@ -105,4 +104,32 @@ Jelen formájában ellenőrzi a nedvességet:
 
 A szivattyú aktiválása. 7-es GPIO PIN-en, 1 sec bekapcsolási idővel. 
 
------------------------------
+* **auto_water.py** 
+
+A Flask Webserver-hez kötött script.
+Gyakorlatilag aktiválhatóvá teszi a "water.py" script-ben található "auto_water()" funkciót.
+
+`if __name__ == "__main__": # weblaphoz kötés`
+
+`water.auto_water() # aktiválja az "auto_water" funkciót.`
+
+* **web_plants.py**
+
+Ez a script tartalmazza a "main.html"-hez kötött python scripteket.
+
+`check_last_watered()`
+
+Gomb nyomására lekéri a "last_watered" funkciót.
+
+`action()`
+
+Figyeli a sensor adatokat, átfordítja megadott szöveggé a szenzor "1" és "0" értékét a honlap számára.
+
+`action2()`
+
+Aktiválja a szivattyút.
+
+`auto_water(toggle)`
+
+Funkcionálisan aktiválja vagy megszakítja az "auto_water.py" scriptet.
+
