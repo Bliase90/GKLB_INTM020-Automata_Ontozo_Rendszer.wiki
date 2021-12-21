@@ -120,3 +120,14 @@ Az `apt-get update` parancs ezt a cache-ben található listát frissíti.
 
 Lényege:
 Ezzel a parancssal letöltjük a PHP környezetet Pi-re.
+
+## Adatbázis Létrehozása
+
+1. Lépj be az sql-be: `sudo mysql -u root -p`
+2. Hozd létre az adatbázist: `CREATE DATABASE sensor;`
+3. Válts az adatbázisra `USE sensor;`
+4. Hozz létre admin felhasználót: `CREATE USER ‘admin’@’localhost’ IDENTIFIED BY ‘admin’;`
+5. Add meg a jogosultságokat a felhasználónak: `GRANT ALL PRIVILEGES ON sensor.* TO ‘admin’@’localhost’;`
+6. Mentsd el a módosításokat: `FLUSH PRIVILEGES;`
+7. Indítsd újra a service-t: `sudo service mariadb restart`
+
