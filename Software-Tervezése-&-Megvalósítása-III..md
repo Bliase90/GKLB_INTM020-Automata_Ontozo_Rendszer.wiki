@@ -69,6 +69,7 @@ SQL Query definiálása.
 `$dateTemp[$index]=$row;`
 `$index++;`
 `}`
+
 SQL adatok lekérése és tárolása
 
 `mysqli_close();`
