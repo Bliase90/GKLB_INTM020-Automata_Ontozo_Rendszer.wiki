@@ -9,12 +9,14 @@
 >
 > 1db [Ellenállás (180 Ohm)](https://hu.farnell.com/multicomp/mf25-180r/res-180r-1-250mw-axial-metal-film/dp/9341420)
 >
+> 1db több érintkezővel rendelkező csatlakozó toldó 
+>
 
 ## Bekötési Rajz Vázlata
 
 ### Vázlat
 
-![Bekötési Rajz Terv V1](https://i.imgur.com/Ci962xs.png)
+![Bekötési Rajz Terv V2](https://i.imgur.com/za5suRa.png)
 
 ### Áramköri Séma Vázlat
 ![Áramköri Séma Vázlata](https://i.imgur.com/D06wdIt.png)
