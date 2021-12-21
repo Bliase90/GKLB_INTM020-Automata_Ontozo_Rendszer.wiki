@@ -42,7 +42,7 @@ Főbb eszközök Specifikációját lásd: ["Appendix_A: Required Equipment Deta
  
 ## Fejlesztési Fázisok
 
-### Hardware Tervezése I.
+### [Hardware Tervezése I.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Tervez%C3%A9se-I.)
 
 Tömören a Szekció Tartalma:
 - Az első verzió hardware-es megtervezése.
