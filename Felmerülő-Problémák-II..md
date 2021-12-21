@@ -14,4 +14,10 @@
 **4.** Zöld LED nem aktív (nem világít).
 > **Lehetséges megoldás:** A forrasztás kontaktos, javítani kellett.
 > 
- 
+**5.** MySQL helyett Mariadb van. Emiatt telepítési parancsok nem működnek.
+> **Lehetséges megoldás:** Utána kell olvasni az új parancsoknak.
+> 
+**6.** MySQL helyett Mariadb van. Emiatt Python parancsok nem működnek.
+> **Lehetséges megoldás:** Utána kell olvasni az új szintaxisoknak.
+> Link: [mariadb_python_guide](https://mariadb.com/resources/blog/how-to-connect-python-programs-to-mariadb/)
+> 
