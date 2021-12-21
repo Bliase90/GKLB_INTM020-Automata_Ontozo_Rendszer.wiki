@@ -51,13 +51,15 @@ Tömören a Szekció Tartalma:
 ### Hardware Megvalósítása I.
 
 Tömören a Szekció Tartalma:
-- Az első verzió hardware-es megtervezése.
+- Az első verzió hardware-es megvalósítása.
 - Esetleges további lehetőségek elemzése.
 
 ### Software Tervezése I.
 
 Tömören a Szekció Tartalma:
+
 - Az első verzió software-es megtervezése.
+- Esetleges fejlesztési lehetőségek felmérése.
 
 ### Software Megvalósítása I.
 
@@ -74,13 +76,35 @@ Tömören a Szekció Tartalma:
 
 ### Hardware Tervezése II.
 
+Tömören a Szekció Tartalma:
+- A második verzió hardware-es megtervezése.
+- Szükséges Eszközök Beszerzése
+
 ### Hardware Megvalósítása II.
+
+Tömören a Szekció Tartalma:
+- A második verzió hardware-es megvalósítása.
+- Esetleges további lehetőségek elemzése.
 
 ### Software Tervezése II.
 
+Tömören a Szekció Tartalma:
+
+- A második verzió software-es megtervezése.
+- Esetleges fejlesztési lehetőségek felmérése.
+
 ### Software Megvalósítása II.
 
+Tömören a Szekció Tartalma:
+- A második verzióhoz szükséges szoftverek telepítése.
+- A tervezett kódok megírása.
+- A Tervezett kódok kipróbálása.
+
 ### Felemrülő Problémák II.
+
+Tömören a Szekció Tartalma:
+- Felemrült problémák leírása.
+- Felmerült problémák megoldásának módja. 
 
 ### Hardware Tervezése III.
 
