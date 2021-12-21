@@ -40,3 +40,34 @@ Vágjunk is bele a tervezésbe és megvalósításba...
 
 Főbb eszközök Specifikációját lásd: ["Appendix_A: Required Equipment Details"](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Eszk%C3%B6z-Specifik%C3%A1ci%C3%B3k)szekcióban.
  
+## Fejlesztési Fázisok
+
+### Hardware Tervezése I.
+
+### Hardware Megvalósítása I.
+
+### Software Tervezése I.
+
+### Software Megvalósítása I.
+
+### Felemrülő Problémák I.
+
+### Hardware Tervezése II.
+
+### Hardware Megvalósítása II.
+
+### Software Tervezése II.
+
+### Software Megvalósítása II.
+
+### Felemrülő Problémák II.
+
+### Hardware Tervezése III.
+
+### Hardware Megvalósítása III.
+
+### Software Tervezése III.
+
+### Software Megvalósítása III.
+
+### Felemrülő Problémák III.
