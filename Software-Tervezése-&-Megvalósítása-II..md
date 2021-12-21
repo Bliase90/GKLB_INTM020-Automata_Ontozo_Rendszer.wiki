@@ -103,7 +103,7 @@ Megpróbálja ping-el elérni a 8.8.8.8 publikus DNS címet.
 `sudo ip link set wlan0 down;`
 `sudo ip link set wlan0 up;`
 
-Ha nem sikerül újraindítja a wlan interface-t.
+Ha nem sikerül a ping újraindítja a wlan interface-t.
 
 * **Crontab létrehozása**
 
@@ -113,7 +113,7 @@ Megnyitja a crontab file-t szerkesztésre.
 
 A legutolsó üres sorhoz kell hozzáadni az alábbi bejegyzést, majd lementeni a crontab-ot:
 
-`@reboot cd <your path to web_plants>; sudo python3.4 web_plants.py`
+`*/5**** /usr/bin/sudo -H /usr/local/bin/check_wifi.sh >> /dev/null 2>&1`
 
-Így a pi újrainduláskor automatán elindítja majd a Flask webservert.
+5 percenként futtatja a wifi elérhetőségi scriptet.
 
