@@ -11,6 +11,8 @@
 >
 > 1db [Ellenállás (180 Ohm)](https://hu.farnell.com/multicomp/mf25-180r/res-180r-1-250mw-axial-metal-film/dp/9341420)
 >
+>![resistor](https://i.imgur.com/YxZvqof.png)
+>
 > 1db több érintkezővel rendelkező csatlakozó toldó 
 
 >![toldó](https://malnapc.cdn.shoprenter.hu/custom/malnapc/image/cache/w640h480wt1q100/images/33214_A1112_Raspberry_Pi_GPIO_csatlakozo.jpg?>lastmod=1600705841.1629654137)
