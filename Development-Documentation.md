@@ -44,13 +44,33 @@ Főbb eszközök Specifikációját lásd: ["Appendix_A: Required Equipment Deta
 
 ### Hardware Tervezése I.
 
+Tömören a Szekció Tartalma:
+- Az első verzió hardware-es megtervezése.
+- Szükséges Eszközök Beszerzése
+
 ### Hardware Megvalósítása I.
+
+Tömören a Szekció Tartalma:
+- Az első verzió hardware-es megtervezése.
+- Esetleges további lehetőségek elemzése.
 
 ### Software Tervezése I.
 
+Tömören a Szekció Tartalma:
+- Az első verzió software-es megtervezése.
+
 ### Software Megvalósítása I.
 
+Tömören a Szekció Tartalma:
+- Az első verzióhoz szükséges szoftverek telepítése.
+- A tervezett kódok megírása.
+- A Tervezett kódok kipróbálása.
+
 ### Felemrülő Problémák I.
+
+Tömören a Szekció Tartalma:
+- Felemrült problémák leírása.
+- Felmerült problémák megoldásának módja. 
 
 ### Hardware Tervezése II.
 
