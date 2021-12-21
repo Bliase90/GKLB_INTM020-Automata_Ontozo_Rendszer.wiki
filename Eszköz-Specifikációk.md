@@ -23,7 +23,7 @@
 
 ## SparkFun Soil Moisture Sensor (nedvesség érzékelő szenzor)
 
-### Szenzor Rajzának letöltéséhez kattints a képre!
+### Szenzor sematikus rajzának megnyitásához kattints a képre!
 
 [![Nedvesség Szenzor](https://cdn.sparkfun.com//assets/parts/1/1/0/4/0/13637-01.jpg)](https://cdn.sparkfun.com/datasheets/Sensors/Biometric/SparkFun_Soil_Moisture_Sensor.pdf)
 
