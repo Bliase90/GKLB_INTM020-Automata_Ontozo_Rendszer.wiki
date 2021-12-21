@@ -2,7 +2,7 @@
 
 > *  mariadb php connector
 >
-> * [PHP(+mysqli)](https://www.php.net/manual/en/function.mysql-connect.php)
+> * [PHP(+mysqli)](https://www.php.net/manual/en/mysqli.quickstart.connections.php)
 >
 > * [High Charts (importálni kell php weboldalba)](https://api.highcharts.com/highcharts/time.timezone)
 >
@@ -51,22 +51,26 @@ Az a file, mely wegoldalként megjeleníti az adatbázisból kinyert adatokat.
 `$username="admin";`
 `$password="admin";`
 `$database="sensor";`
+`$localhost="localhost";`
 
-`mysql_connect(localhost,$username,$password);`
-`@mysql_select_db($database) or die ( "Unable to make it happen Cap'n");`
+`$mysqli = new mysqli($localhost, $username, $password, $database);`
 
-`$query = "SELECT datetime, temperature FROM bmesensor";`
-`$result = mysql_query($query);`
+Csatlakozás az sql szerverhez.
+
+`$query = "SELECT datetime, water_count FROM soil_sensor";`
+
+SQL Query definiálása. 
+
+`$result = mysqli_query($mysqli, $query);`
 `$dateTemp = array();`
 `$index = 0;`
-`while ($row = mysql_fetch_array($result, MYSQL_NUM))`
+`while ($row = mysqli_fetch_array($result, MYSQL_NUM))`
 `{`
 `$dateTemp[$index]=$row;`
 `$index++;`
 `}`
+SQL adatok lekérése és tárolása
 
-`//echo json_encode($dateTemp, JSON_NUMERIC_CHECK);`
-
-`mysql_close();`
+`mysqli_close();`
 
 `?>`
