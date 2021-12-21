@@ -75,7 +75,7 @@ Ez telepíteni fogja a "Flask Webserver"-t.
 
 Ez telepíteni fogja a PSUTIL modult.
 
-* **mariadb**
+* **Mariadb**
 
 1. Nyiss meg egy terminál ablakot és add ki az alábbi parancsot: `sudo apt-get update`
 
@@ -105,3 +105,18 @@ Telepíti a Mariadb-hez tartozó "Python connector" modult.
 
 Lényege:
 Telepíti a Mariadb-hez tartozó "PHP connector" modult.
+
+* **[PHP(+mysqli)](https://www.php.net/manual/en/function.mysql-connect.php)**
+
+1. Nyiss meg egy terminál ablakot és add ki az alábbi parancsot: `sudo apt-get update`
+
+A parancs lényege:
+
+Az apt egy "package manager", ami gyorsítja a hálózaton elérhető szoftveres frissítések idejét. 
+Local cache segítségével tárolja, hogy milyen szoftveres csomagok, hol érhetőek el az interneten.
+Az `apt-get update` parancs ezt a cache-ben található listát frissíti.
+
+2. Ezután add ki az alábbi parancsot: `sudo apt-get install apache2 php libapache2-mod-php`
+
+Lényege:
+Ezzel a parancssal letöltjük a PHP környezetet Pi-re.
