@@ -1,1 +1,1 @@
-Software Tervezése I.
+Szükséges
