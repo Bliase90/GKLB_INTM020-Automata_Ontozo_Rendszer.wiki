@@ -5,7 +5,7 @@
 >
 > 1db [Potentiométer (10kOhm)](https://hu.farnell.com/tt-electronics-bi-technologies/p160kn-0qd15b10k/rotary-potentiometer-10kohm-16mm/dp/1782728?gclid=Cj0KCQiAzfuNBhCGARIsAD1nu--AaJTQH_BDBb4y6vAlDmec82BW9SiFY-LAyryHNM-SzqTraqJCZekaAlPdEALw_wcB&mckv=svgGb5eyG_dc|pcrid|513928396223|plid||kword||match||slid||product|1782728|pgrid|120785174877|ptaid|aud-910428655609:pla-327846201734|&CMP=KNC-GHU-GEN-SHOPPING-Whoop-14-April-2021&gross_price=true)
 >
-> 3db [LED (2db piros vagy sárga)](https://hu.farnell.com/multicomp-pro/mp008247/led-red-4mcd-629nm-5mm/dp/3796273?st=led%20diode) |[1db Zöld](https://hu.farnell.com/multicomp-pro/mp008248/led-green-2-5mcd-572nm-5mm/dp/3796274?st=led%20diode)
+> 3db [LED (2db piros vagy sárga)](https://hu.farnell.com/multicomp-pro/mp008247/led-red-4mcd-629nm-5mm/dp/3796273?st=led%20diode) |[1db Zöld LED](https://hu.farnell.com/multicomp-pro/mp008248/led-green-2-5mcd-572nm-5mm/dp/3796274?st=led%20diode)
 >
 > 1db [Ellenállás (180 Ohm)](https://hu.farnell.com/multicomp/mf25-180r/res-180r-1-250mw-axial-metal-film/dp/9341420)
 >
