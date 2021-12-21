@@ -12,4 +12,9 @@
 >
 > Tehát a megfelelő kód a `wet = get_status(pin = water_sensor_pin) == 1`
 
+**3.** Első futtatáskor a "water.py" script állandóan le crash-elt.
+> **Lehetséges megoldás:** Az alábbi sorban "pump_on()" funkció alábbi sorában található a hiba forrása `f = open("last_watered.txt", "w")`
+> 
+> Nevezetesen:  Ha még nem létezik a file, akkor nem lehet megnyitni írásra. Ezt a "w+" szintaxissal lehet megoldani.
+
  
