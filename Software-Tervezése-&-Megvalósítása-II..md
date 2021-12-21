@@ -92,7 +92,18 @@ Aktiválja és commit-ot csinál a definiált query-n.
 
 * **check_wifi.sh** 
 
+`#!/bin/bash`
 
+Jelzi, hogy ez "bash script".
+
+`ping -c2 -i3 8.8.8.8;`
+
+Megpróbálja ping-el elérni a 8.8.8.8 publikus DNS címet.
+
+`sudo ip link set wlan0 down;`
+`sudo ip link set wlan0 up;`
+
+Ha nem sikerül újraindítja a wlan interface-t.
 
 * **Crontab létrehozása**
 
