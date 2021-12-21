@@ -40,6 +40,22 @@ Vágjunk is bele a tervezésbe és megvalósításba...
 
 Főbb eszközök Specifikációját lásd: ["Appendix_A: Required Equipment Details"](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Eszk%C3%B6z-Specifik%C3%A1ci%C3%B3k)szekcióban.
  
+## **Telepítendő Szoftverek**
+>
+> [mariadb (mysql server - raspberry pi)](https://mariadb.org/)
+> + mariadb-python connector
+> + mariadb php connector
+>
+> apache2 webserver (eleve telepítve van Raspbian Image-en)
+>
+>
+>
+>
+>
+>
+>
+>
+
 ## Fejlesztési Fázisok
 
 ### [Hardware Tervezése I.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Tervez%C3%A9se-I.)
