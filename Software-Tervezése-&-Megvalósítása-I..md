@@ -29,9 +29,38 @@
 * Illetve ehhez léterhozunk egy "auto-water" scriptet, ami mindezt ciklikusan és automatikusan el végzi.
 * Végül Crontab segítségével megoldjuk, hogy a weboldal automatikusan elinduljon, ha bekapcsoljuk a Raspberry Pi-t.
 
+## Megvalósítás
+
+### Szoftverek, Modulok Telepítése
+
+* **Python + RPi.GPIO modul telepítése**
+
+1. Nyiss meg egy terminál ablakot és add ki az alábbi parancsot: `sudo apt-get update`
+
+A parancs lényege:
+
+Az apt egy "package manager", ami gyorsítja a hálózaton elérhető szoftveres frissítések idejét. 
+Local cache segítségével tárolja, hogy milyen szoftveres csomagok, hol érhetőek el az interneten.
+Az `apt-get update` parancs ezt a cache-ben található listát frissíti.
+
+2. Ezután add ki az alábbi parancsot: `sudo apt-get upgrade`
+
+Lényege:
+Az “apt-get upgrade” frissíti az összes jelenleg a Rapsberry-n található csomagot a legfrisebb verzióra.
+
+3. Végül add ki az alábbi parancsot: `sudo apt-get install python3-rpi.gpio`
+
+Lényege:
+Telepíti vagy frissíti a Python programozó környezetet, illetve a hozzá köthető Rpi.GPIO modult.
 
 
+* **Flask + PSUTIL modul telepítése**
+1. Add ki a következő parancsot: `$> python3.4 -m pip install flask `
 
+Ez telepíteni fogja a "Flask Webserver"-t.
 
+2. Majd add ki a következő parancsot: `$> python3.4 -m pip install psutil`
+
+Ez telepíteni fogja a PSUTIL modult.
 
 
