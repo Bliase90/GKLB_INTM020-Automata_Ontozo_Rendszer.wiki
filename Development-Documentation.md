@@ -84,10 +84,10 @@ Tömören a Szekció Tartalma:
 - A tervezett kódok megírása.
 - A Tervezett kódok kipróbálása.
 
-### Felemrülő Problémák I.
+### Felmerülő Problémák I.
 
 Tömören a Szekció Tartalma:
-- Felemrült problémák leírása.
+- Felmerült problémák leírása.
 - Felmerült problémák megoldásának módja. 
 
 ### Hardware Tervezése II.
@@ -116,18 +116,40 @@ Tömören a Szekció Tartalma:
 - A tervezett kódok megírása.
 - A Tervezett kódok kipróbálása.
 
-### Felemrülő Problémák II.
+### Felmerülő Problémák II.
 
 Tömören a Szekció Tartalma:
-- Felemrült problémák leírása.
+- Felmerült problémák leírása.
 - Felmerült problémák megoldásának módja. 
 
 ### Hardware Tervezése III.
 
+Tömören a Szekció Tartalma:
+- A harmadik verzió hardware-es megtervezése.
+- Szükséges Eszközök Beszerzése
+
 ### Hardware Megvalósítása III.
+
+Tömören a Szekció Tartalma:
+- A harmadik verzió hardware-es megvalósítása.
+- Esetleges további lehetőségek elemzése.
 
 ### Software Tervezése III.
 
+Tömören a Szekció Tartalma:
+
+- A harmadik verzió software-es megtervezése.
+- Esetleges fejlesztési lehetőségek felmérése.
+
 ### Software Megvalósítása III.
 
-### Felemrülő Problémák III.
+Tömören a Szekció Tartalma:
+- A harmadik verzióhoz szükséges szoftverek telepítése.
+- A tervezett kódok megírása.
+- A Tervezett kódok kipróbálása.
+
+### Felmerülő Problémák III.
+
+Tömören a Szekció Tartalma:
+- Felmerült problémák leírása.
+- Felmerült problémák megoldásának módja. 
