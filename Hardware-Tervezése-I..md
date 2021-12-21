@@ -47,6 +47,6 @@
 6. A **nedvesség szenzor földelését** csatlakoztatni kell a GPIO 14(GND)-os lábhoz.
 7. A **nedvesség szenzor "jel vonalát"** csatlakoztatni kell a GPIO(GND) 14-es lábhoz.
 8. A **nedvesség szenzor "pozitív vonalát"** csatlakoztatni kell a GPIO(5V) 02-es lábhoz.
-9. Raspberry Pi GPIO 04 lábát össze kell kötni a relés panel "IN-1" lábával.
-10. Raspberry Pi GPIO 02 lábát össze kell kötni a relés panel "VCC" lábával.
-11. Raspberry Pi GPIO 06 lábát össze kell kötni a relés panel "GND" lábával.
+9. **Raspberry Pi GPIO 04 lábát** össze kell kötni a relés panel "IN-1" lábával.
+10. **Raspberry Pi GPIO 02 lábát** össze kell kötni a relés panel "VCC" lábával.
+11. **Raspberry Pi GPIO 06 lábát** össze kell kötni a relés panel "GND" lábával.
