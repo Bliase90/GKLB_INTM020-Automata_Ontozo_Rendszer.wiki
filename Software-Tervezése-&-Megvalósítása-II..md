@@ -57,99 +57,42 @@ Telepíti a Mariadb-hez tartozó "PHP connector" modult.
 
 ### Programok Megírása
 
-* **water.py** 
+* **water.py** módosítása
 
 A "water.py" egy Python script, ami a főbb funkciókat fogja ellátni a GPIO vezérlésben beleértve a szenzort, szivattyút.
 
 **A python kód:**
 
-Modulok Importálása:
+Új Modulok Importálása:
 
-`import RPi.GPIO as GPIO`
-`import datetime`
-`import time`
+`import os`
+`import glob`
+`import mariadb`
+`import sys`
 
-Funkció: 
+Új Funkciók: 
 
-`def get_last_watered()`
+`conn = mariadb.connect(host="localhost", user="admin", password="admin", database="sensor")`
 
-Visszaadja a .txt-ben tárolt értéket, amikor utoljára volt öntözve a növény.
+Definiálja za adatbázis kapcsolatot.
 
-`def get_status(pin = 8)`
+`cur = conn.cursor()`
 
-Visszaadja a nedvesség szenzor logikai mért értékét '1' v. '0' (8-as GPIO PIN-en)
+Csatlakozik az adatbázishoz.
 
-`def init_output(pin)`
+`sql = ("INSERT INTO soil_sensor (datetime,wet,water_count,Last_Watered) VALUES (%s,%s,%s,%s)", (secs, last_reading, consecutive_water_count, watered))`
 
-A Kimeneti értékek inicializálása (megadott PIN-en).
+Az "sql" változóba definiálunk "INSERT" query-t.
 
-`def auto_water(delay = 5, pump_pin = 7, water_sensor_pin = 8)`
+`cur.execute(*sql)`
 
-Az "automata öntözés" fő funkciója. 
-5 másodperces késleltetés, 7-es GPIO pin-en van a szivattyú, nedvesség szenzor a 8-as GPIO pin-en van.
+`conn.commit()`
 
-Jelen formájában ellenőrzi a nedvességet:
-- ha száraz, akkor aktiválja a pumpát, majd lementi .txt-ben az utolsó öntözés idejét.
-- CTRL+C kombinációval megszakítható a script.
+Aktiválja és commit-ot csinál a definiált query-n.
 
-`def pump_on(pump_pin = 7, delay = 1)`
+* **check_wifi.sh** 
 
-A szivattyú aktiválása. 7-es GPIO PIN-en, 1 sec bekapcsolási idővel. 
 
-* **auto_water.py** 
-
-A Flask Webserver-hez kötött script.
-Gyakorlatilag aktiválhatóvá teszi a "water.py" script-ben található "auto_water()" funkciót.
-
-`if __name__ == "__main__": # weblaphoz kötés`
-
-`water.auto_water() # aktiválja az "auto_water" funkciót.`
-
-* **web_plants.py**
-
-Ez a script tartalmazza a "main.html"-hez kötött python scripteket.
-
-`check_last_watered()`
-
-Gomb nyomására lekéri a "last_watered" funkciót.
-
-`action()`
-
-Figyeli a sensor adatokat, átfordítja megadott szöveggé a szenzor "1" és "0" értékét a honlap számára.
-
-`action2()`
-
-Aktiválja a szivattyút.
-
-`auto_water(toggle)`
-
-Funkcionálisan aktiválja vagy megszakítja az "auto_water.py" scriptet.
-
-* **main.html**
-
-Egyszerű weboldal, könnyen vezérelhető "remote control" megoldásához.
-
-`<body>`
-
-`<h1>PLANT HELPLINE</h1>`
-
-`<h2>The date and time on the server is: {{ time }}</h2>`
-
-`<h2> {{ text }} </h2>`
-
-`<a href="/auto/water/ON"><button>Turn ON Auto Watering</button></a>`
-
-`<a href="/auto/water/OFF"><button>Turn OFF Auto Watering</button></a>`
-
-`<a href="/sensor"><button>Check Soil Status</button></a> <br>`
-
-`<a href="/water"><button>Water Once</button></a>`
-
-`<a href="/last_watered"><button>Check Time Last Watered</button></a>`
-
-`</body>`
-
-Egyszerű honlap megoldása 5db "gomb"="button" vezérlővel.
 
 * **Crontab létrehozása**
 
