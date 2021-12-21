@@ -131,3 +131,36 @@ Ezzel a parancssal letöltjük a PHP környezetet Pi-re.
 6. Mentsd el a módosításokat: `FLUSH PRIVILEGES;`
 7. Indítsd újra a service-t: `sudo service mariadb restart`
 8. Hozd létre a táblát: create table soil_Sensor(datetime BIGINT NOT NULL, wet BINARY NULL, wet_count INT NULL, last_watered VARCHAR(100) NULL);
+
+## Programok, Scriptek aktiválása
+
+* **water.py**
+1. Töltsd le GIT-ről.
+2. Másold be a `/Home/Pi/Public` mappába.
+
+* **auto_water.py**
+1. Töltsd le GIT-ről.
+2. Másold be a `/Home/Pi/Public` mappába.
+
+* **web_plants.py**
+1. Töltsd le GIT-ről.
+2. Másold be a `/Home/Pi/Public` mappába.
+
+* **main.html**
+1. Töltsd le GIT-ről.
+2. Másold be a `/Home/Pi/Public/templates` mappába.
+3. Szerkeszd a crontab-ot: `$> sudo crontab -e`
+4. Add a végéhez ezt a sort: `@reboot cd <your path to web_plants>; sudo python3.4 web_plants.py`
+
+* **check_wifi.sh**
+1. Töltsd le GIT-ről.
+2. Másold be a `/usr/local/bin` mappába.
+3. Szerkeszd a crontab-ot: `$> sudo crontab -e`
+4. Add a végéhez ezt a sort: `*/5**** /usr/bin/sudo -H /usr/local/bin/check_wifi.sh >> /dev/null 2>&1`
+
+* **index.php**
+1. Töltsd le GIT-ről.
+2. Másold be a `/var/www/html` mappába.
+3. Töröld a `/var/www/html` mappából az "index.html" file-t.
+
+
