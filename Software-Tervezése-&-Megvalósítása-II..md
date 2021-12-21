@@ -34,25 +34,23 @@ Az apt egy "package manager", ami gyorsítja a hálózaton elérhető szoftveres
 Local cache segítségével tárolja, hogy milyen szoftveres csomagok, hol érhetőek el az interneten.
 Az `apt-get update` parancs ezt a cache-ben található listát frissíti.
 
-2. Ezután add ki az alábbi parancsot: `sudo apt-get upgrade`
+2. Ezután add ki az alábbi parancsot: `sudo apt-get install mariadb`
 
 Lényege:
-Az “apt-get upgrade” frissíti az összes jelenleg a Rapsberry-n található csomagot a legfrisebb verzióra.
+Ezzel a parnacssal letöltjüj a "Mariadb"(MySQL-t váltotta fel) csomagot a Pi-re.
 
-3. Végül add ki az alábbi parancsot: `sudo apt-get install python3-rpi.gpio`
+
+3. Add ki az alábbi parancsot: `sudo mysql_secure_installation`
 
 Lényege:
-Telepíti vagy frissíti a Python programozó környezetet, illetve a hozzá köthető Rpi.GPIO modult.
+Biztonásgos módon telepíti a Mariadb-t.
 
+4. Majd add ki az alábbi parancsot: `$ pip3 install mariadb`
 
-* **Flask + PSUTIL modul telepítése**
-1. Add ki a következő parancsot: `$> python3.4 -m pip install flask `
+Lényege:
+Telepíti a Mariadb-hez tartozó "Python connector" modult.
 
-Ez telepíteni fogja a "Flask Webserver"-t.
-
-2. Majd add ki a következő parancsot: `$> python3.4 -m pip install psutil`
-
-Ez telepíteni fogja a PSUTIL modult.
+5. Végül add ki ezt a parancsot: `sudo apt-get install mariadb-server mariadb-client php-mysql`
 
 ### Programok Megírása
 
