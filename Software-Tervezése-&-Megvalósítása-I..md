@@ -133,3 +133,41 @@ Aktiválja a szivattyút.
 
 Funkcionálisan aktiválja vagy megszakítja az "auto_water.py" scriptet.
 
+* **main.html**
+
+Egyszerű weboldal, könnyen vezérelhető "remote control" megoldásához.
+
+`<body>`
+
+`<h1>PLANT HELPLINE</h1>`
+
+`<h2>The date and time on the server is: {{ time }}</h2>`
+
+`<h2> {{ text }} </h2>`
+
+`<a href="/auto/water/ON"><button>Turn ON Auto Watering</button></a>`
+
+`<a href="/auto/water/OFF"><button>Turn OFF Auto Watering</button></a>`
+
+`<a href="/sensor"><button>Check Soil Status</button></a> <br>`
+
+`<a href="/water"><button>Water Once</button></a>`
+
+`<a href="/last_watered"><button>Check Time Last Watered</button></a>`
+
+`</body>`
+
+Egyszerű honlap megoldása 5db "gomb"="button" vezérlővel.
+
+* **Crontab létrehozása**
+
+`crontab -e`
+
+Megnyitja a crontab file-t szerkesztésre.
+
+A legutolsó üres sorhoz kell hozzáadni az alábbi bejegyzést, majd lementeni a crontab-ot:
+
+`@reboot cd <your path to web_plants>; sudo python3.4 web_plants.py`
+
+Így a pi újrainduláskor automatán elindítja majd a Flask webservert.
+
