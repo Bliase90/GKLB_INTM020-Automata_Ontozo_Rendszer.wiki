@@ -48,7 +48,7 @@ Tömören a Szekció Tartalma:
 - Az első verzió hardware-es megtervezése.
 - Szükséges Eszközök Beszerzése
 
-### Hardware Megvalósítása I.
+### [Hardware Megvalósítása I.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Hardware-Megval%C3%B3s%C3%ADt%C3%A1sa-I.)
 
 Tömören a Szekció Tartalma:
 - Az első verzió hardware-es megvalósítása.
