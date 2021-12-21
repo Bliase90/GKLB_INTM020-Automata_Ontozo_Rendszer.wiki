@@ -38,5 +38,5 @@ Vágjunk is bele a tervezésbe és megvalósításba...
 >
 > 1db  kis méretű csillag csavarhúzó |[Link Nem Elérhető]
 
-Főbb eszközök Specifikációját lásd: "Appendix_A: Required Equipment Details" szekcióban.
+Főbb eszközök Specifikációját lásd: ["Appendix_A: Required Equipment Details"](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Eszk%C3%B6z-Specifik%C3%A1ci%C3%B3k)szekcióban.
  
