@@ -54,7 +54,7 @@ Tömören a Szekció Tartalma:
 - Az első verzió hardware-es megvalósítása.
 - Esetleges további lehetőségek elemzése.
 
-### Software Tervezése I.
+### [Software Tervezése I.](https://github.com/Bliase90/GKLB_INTM020-Automata_Ontozo_Rendszer/wiki/Software-Tervez%C3%A9se-I.)
 
 Tömören a Szekció Tartalma:
 
