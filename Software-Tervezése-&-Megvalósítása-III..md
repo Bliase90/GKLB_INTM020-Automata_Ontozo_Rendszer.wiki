@@ -83,12 +83,18 @@ SQL adatok lekérése és tárolása
 `$('#container').highcharts({`
 `chart: {`
 `type: 'line'`
+
+Chart típusa (line).
+
 `},`
 `time: {`
 `timezone: 'America/New_York'`
+
+Időzóna beállítása.
+
 `},`
 `title: {`
-`text: 'Temperature vs Time'`
+`text: 'Watered vs Time'`
 `},`
 `xAxis: {`
 `title: {`
@@ -98,12 +104,15 @@ SQL adatok lekérése és tárolása
 `},`
 `yAxis: {`
 `title: {`
-`text: 'Temperature'`
+`text: 'Watered_Count'`
 `}`
 `},`
 `series: [{`
-`name: 'Celcius',`
+`name: 'Watered',`
 `data: <?php echo json_encode($dateTemp, JSON_NUMERIC_CHECK);?>`
+
+Használja a chart-hoz az adatbázisból visszakapott, "array"-ba tárolt értékeket.
+
 `}]`
 `});`
 `});`
