@@ -130,4 +130,4 @@ Ezzel a parancssal letöltjük a PHP környezetet Pi-re.
 5. Add meg a jogosultságokat a felhasználónak: `GRANT ALL PRIVILEGES ON sensor.* TO ‘admin’@’localhost’;`
 6. Mentsd el a módosításokat: `FLUSH PRIVILEGES;`
 7. Indítsd újra a service-t: `sudo service mariadb restart`
-
+8. Hozd létre a táblát: create table soil_Sensor(datetime BIGINT NOT NULL, wet BINARY NULL, wet_count INT NULL, last_watered VARCHAR(100) NULL);
