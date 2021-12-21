@@ -52,6 +52,9 @@ Telepíti a Mariadb-hez tartozó "Python connector" modult.
 
 5. Végül add ki ezt a parancsot: `sudo apt-get install mariadb-server mariadb-client php-mysql`
 
+Lényege:
+Telepíti a Mariadb-hez tartozó "PHP connector" modult.
+
 ### Programok Megírása
 
 * **water.py** 
