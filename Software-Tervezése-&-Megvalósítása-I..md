@@ -63,4 +63,46 @@ Ez telepíteni fogja a "Flask Webserver"-t.
 
 Ez telepíteni fogja a PSUTIL modult.
 
+### Programok Megírása
 
+* **water.py** 
+
+A "water.py" egy Python script, ami a főbb funkciókat fogja ellátni a GPIO vezérlésben beleértve a szenzort, szivattyút.
+
+A python kód:
+-----------------------------
+
+Modulok Importálása:
+
+`import RPi.GPIO as GPIO`
+`import datetime`
+`import time`
+
+Funkció: 
+
+`def get_last_watered()`
+
+Visszaadja a .txt-ben tárolt értéket, amikor utoljára volt öntözve a növény.
+
+`def get_status(pin = 8)`
+
+Visszaadja a nedvesség szenzor logikai mért értékét '1' v. '0' (8-as GPIO PIN-en)
+
+`def init_output(pin)`
+
+A Kimeneti értékek inicializálása (megadott PIN-en).
+
+`def auto_water(delay = 5, pump_pin = 7, water_sensor_pin = 8)`
+
+Az "automata öntözés" fő funkciója. 
+5 másodperces késleltetés, 7-es GPIO pin-en van a szivattyú, nedvesség szenzor a 8-as GPIO pin-en van.
+
+Jelen formájában ellenőrzi a nedvességet:
+- ha száraz, akkor aktiválja a pumpát, majd lementi .txt-ben az utolsó öntözés idejét.
+- CTRL+C kombinációval megszakítható a script.
+
+`def pump_on(pump_pin = 7, delay = 1)`
+
+A szivattyú aktiválása. 7-es GPIO PIN-en, 1 sec bekapcsolási idővel. 
+
+-----------------------------
