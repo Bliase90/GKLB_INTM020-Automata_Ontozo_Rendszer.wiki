@@ -37,3 +37,6 @@ Vágjunk is bele a tervezésbe és megvalósításba...
 > 1 tekercs [Forrasztó ón](https://www.forrasztastechnologia.hu/forrasz-anyagok/forraszto-on) 
 >
 > 1db  kis méretű csillag csavarhúzó |[Link Nem Elérhető]
+
+Főbb eszközök Specifikációját lásd: "Appendix_A: Required Equipment Details" szekcióban.
+ 
