@@ -42,19 +42,19 @@ Főbb eszközök Specifikációját lásd: ["Appendix_A: Required Equipment Deta
  
 ## **Szükséges Szoftverek**
 >
-> [mariadb (mysql server - raspberry pi)](https://mariadb.org/)
-> + mariadb-python connector
-> + mariadb php connector
+> * [mariadb (mysql server - raspberry pi)](https://mariadb.org/)
+> * *  mariadb-python connector
+> * *  mariadb php connector
 >
-> apache2 webserver (telepítve van Raspbian Image-en)
+> * apache2 webserver (telepítve van Raspbian Image-en)
 >
->[Python (telepítve van, de frissíteni kell)](https://www.python.org/)
+>* [Python (telepítve van, de frissíteni kell)](https://www.python.org/)
 >
->[PHP(+mysqli)](https://www.php.net/manual/en/function.mysql-connect.php)
+>* [PHP(+mysqli)](https://www.php.net/manual/en/function.mysql-connect.php)
 >
->FLASK (raspberry parancssorból telepíthető) 
+>* FLASK (raspberry parancssorból telepíthető) 
 >
->
+>* [High Charts (importálni kell php weboldalba)](https://api.highcharts.com/highcharts/time.timezone)
 
 ## Fejlesztési Fázisok
 
