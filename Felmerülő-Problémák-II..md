@@ -1,6 +1,6 @@
 ## Problémák Listája
 
-**1.Potentiometerrel való Kísérletezés. Először 20KOhm-os Potmétert használtam, de az teljesen bizonytalanná tette a szenzor logikai értékét.** 
+**1.** Potentiometerrel való Kísérletezés. Először 20KOhm-os Potmétert használtam, de az teljesen bizonytalanná tette a szenzor logikai értékét.
 > **Lehetséges megoldás:** Mivel a szenzor áramköri rajzából adódóan tudjuk, hogy 10KOhm-on működik, kipróbáljuk a 10KOhm-os potentiométert.
 >
 
