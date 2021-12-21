@@ -34,11 +34,14 @@
 ### Áramköri Séma Vázlat
 ![Áramköri Séma Vázlata](https://i.imgur.com/D06wdIt.png)
 
-### Vázlatos Leírás
+### Raspberry GPIO számozás
+![Raspberry GPIO számozás](https://i.imgur.com/O1MDU3w.png)
+
+### Szükséges Lépések Vázlatos Leírása
 
 1. Létre kell hozni a **módosított 5V-os táp**ot. Ez azért szükséges, hogy az elektromotoros szivattyú külső forrsából kapja a tápot és ne a Raspberry Pi valamelyik 5V-os GPIO kimenetéről.
 2. A táp pozitív lábát össze kell kötni a a szivattyú pozitív lábával.
 3. Az összekötött két pozitív lábat be kell vezetni a relés panelbe (kiválasztott relé legalsó vonalához).
 4. A módosított táp "földelését" csatlakoztatni kell a kiválasztott relé középső vonalára.
-5. A szivattyú fázisát csatlakoztatni kell a kiválasztott relé legfelső vonalára. 
-6. 
+5. A **szivattyú fázisát** csatlakoztatni kell a kiválasztott relé legfelső vonalára. 
+6. A nedvesség szenzor földelését csatlakoztatni kell a GPIO 06-hoz  
