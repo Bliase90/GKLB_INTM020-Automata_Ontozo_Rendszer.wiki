@@ -18,8 +18,11 @@
 
 ![Bekötési Rajz Terv V2](https://i.imgur.com/za5suRa.png)
 
+![Bekötési Rajz Terv V2](https://i.imgur.com/o804lew.png)
+
+
 ### Áramköri Séma Vázlat
-![Áramköri Séma Vázlata](https://i.imgur.com/D06wdIt.png)
+![Áramköri Séma Vázlata](https://i.imgur.com/R34V21e.png)
 
 ### Raspberry GPIO számozás
 ![Raspberry GPIO számozás](https://www.jameco.com/jameco/workshop/circuitnotes/raspberry_pi_circuit_note_fig2.jpg)
