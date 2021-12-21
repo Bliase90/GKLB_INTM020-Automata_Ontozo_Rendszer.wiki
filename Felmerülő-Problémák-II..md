@@ -9,7 +9,7 @@
 >
 
 **3.** A potentiometer-re kötött Sárga LED állandóan aktív (világít) és a szenzor ellenállás értékétől függő fényerővel teszi ezt.
-> **Lehetséges megoldás:** A LED lába rossz helyre lett kötve, a pot méter "IN" lábára, ahol direkt bemeneti értékként kapja meg a szenzor által leadott > ellenállás értéket. Át kell kötni az "IN" lábról az "out" lábra.
+> **Lehetséges megoldás:** A LED lába rossz helyre lett kötve, a pot méter "IN" lábára, ahol direkt bemeneti értékként kapja meg a szenzor által leadott > ellenállás értéket. Át kell kötni az "in" lábról az "out" lábra.
 > 
 
  
