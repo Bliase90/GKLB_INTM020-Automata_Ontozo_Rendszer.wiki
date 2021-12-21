@@ -75,3 +75,33 @@ Ez telepíteni fogja a "Flask Webserver"-t.
 
 Ez telepíteni fogja a PSUTIL modult.
 
+* **mariadb**
+
+1. Nyiss meg egy terminál ablakot és add ki az alábbi parancsot: `sudo apt-get update`
+
+A parancs lényege:
+
+Az apt egy "package manager", ami gyorsítja a hálózaton elérhető szoftveres frissítések idejét. 
+Local cache segítségével tárolja, hogy milyen szoftveres csomagok, hol érhetőek el az interneten.
+Az `apt-get update` parancs ezt a cache-ben található listát frissíti.
+
+2. Ezután add ki az alábbi parancsot: `sudo apt-get install mariadb`
+
+Lényege:
+Ezzel a parnacssal letöltjüj a "Mariadb"(MySQL-t váltotta fel) csomagot a Pi-re.
+
+
+3. Add ki az alábbi parancsot: `sudo mysql_secure_installation`
+
+Lényege:
+Biztonásgos módon telepíti a Mariadb-t.
+
+4. Majd add ki az alábbi parancsot: `$ pip3 install mariadb`
+
+Lényege:
+Telepíti a Mariadb-hez tartozó "Python connector" modult.
+
+5. Végül add ki ezt a parancsot: `sudo apt-get install mariadb-server mariadb-client php-mysql`
+
+Lényege:
+Telepíti a Mariadb-hez tartozó "PHP connector" modult.
